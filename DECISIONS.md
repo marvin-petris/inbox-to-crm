@@ -140,3 +140,15 @@ Je note ici chaque choix technique ou de méthode, avec l'alternative écartée 
 
 - **Choix** : `extract` renvoie la fiche et les tokens consommés. Les tarifs de Haiku 5.5 sont des constantes, avec le lien de la page officielle.
 - **Premier résultat** : 0,000345 $ par mail en moyenne, 0,017 $ pour les 50 mails. L'entrée représente environ 63 % du coût, à cause de la consigne renvoyée à chaque appel.
+
+## 2026-11-16
+
+### Règles de comparaison pour l'évaluation
+
+- **Choix** : catégorie, urgence, langue et offre comparées à l'identique, sans tenir compte des majuscules, cellule vide = `None`. Nom et société normalisés (minuscules, espaces nettoyés) ; pour la société, les formes juridiques (SARL, SA…) sont retirées. Téléphone comparé sur ses seuls chiffres. Email hors du score du LLM, puisque le code le remplit. Résumé exclu du score automatique, relu à la main sur 10 fiches.
+- **Raison** : ne compter comme erreur que ce qui en est vraiment une. Les règles sont fixées avant la mesure, pour ne pas les ajuster au résultat.
+
+### Identifiants du jeu de vérité sur trois chiffres
+
+- **Constat** : le CSV numérote les mails `1`, `2`… alors que les fichiers s'appellent `001.json`, `002.json`…
+- **Choix** : l'identifiant est formaté sur trois chiffres au chargement, pour relier chaque fiche à sa ligne de vérité.
