@@ -1,35 +1,32 @@
-"""Évalue les fiches extraites par rapport au jeu de vérité."""
+"""Évalue les fiches extraites par rapport au jeu de vérité.
 
+Affiche le résultat dans la console et écrit le rapport Markdown dans data/rapports.
+Lancement depuis la racine : uv run python scripts/evaluer.py
+"""
+
+from datetime import datetime
 from pathlib import Path
 
 from inbox_to_crm.evaluation import (
-    CHAMPS_TEXTE,
+    CHAMPS_EVALUES,
     charger_verite,
-    comparer,
+    evaluer_fiches,
 )
-from inbox_to_crm.models import Fiche
+from inbox_to_crm.rapport import construire_rapport, ecrire_rapport
 
-CHAMPS_EVALUES = CHAMPS_TEXTE + ["telephone"]
 verite = charger_verite(Path("data/verite.csv"))
-corrects = {}
-
-fichiers = sorted(Path("data/fiches").glob("*.json"))
-erreurs = []
+resultat = evaluer_fiches(Path("data/fiches"), verite)
 
 for champ in CHAMPS_EVALUES:
-    corrects[champ] = 0
+    nb = resultat.corrects_par_champ[champ]
+    print(f"{champ} : {nb}/{resultat.total} ({nb / resultat.total:.0%})")
+for erreur in resultat.erreurs:
+    print(
+        f"{erreur.mail} | {erreur.champ} | claude : {erreur.obtenu}"
+        f" | attendu : {erreur.attendu}"
+    )
 
-for chemin in fichiers:
-    cle = chemin.stem
-    fiche = Fiche.model_validate_json(chemin.read_text(encoding="utf-8"))
-    resultats = comparer(fiche, verite[cle])
-    for champ, correct in resultats.items():
-        if correct:
-            corrects[champ] += 1
-        else:
-            erreurs.append((cle, champ, getattr(fiche, champ), verite[cle][champ]))
-total = len(fichiers)
-for champ, nb in corrects.items():
-    print(f"{champ} : {nb}/{total} ({nb / total:.0%})")
-for cle, champ, obtenu, attendu in erreurs:
-    print(f"{cle} | {champ} | claude : {obtenu} | attendu : {attendu}")
+maintenant = datetime.now()
+texte = construire_rapport(resultat, maintenant.date())
+chemin = ecrire_rapport(texte, Path("data/rapports"), maintenant)
+print(f"Rapport écrit : {chemin}")
