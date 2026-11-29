@@ -1,11 +1,11 @@
 {
   "categorie": "question",
-  "urgence": "basse",
+  "urgence": "normale",
   "langue": "fr",
   "nom": "Nathalie Roux",
   "societe": null,
   "telephone": null,
-  "besoin_resume": "Une cliente qui crée son entreprise souhaite savoir comment se déroule l'arrivée d'un nouveau client au cabinet : première étape, délais et documents nécessaires. Aucune urgence indiquée.",
+  "besoin_resume": "Cliente qui crée son entreprise et demande la procédure d'arrivée d'un nouveau client (première étape, délais, documents nécessaires). Pas d'urgence.",
   "offre_concernee": null,
   "email": "nathalie.roux@roux-demo.example"
 }

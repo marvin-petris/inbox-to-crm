@@ -5,7 +5,7 @@
   "nom": null,
   "societe": null,
   "telephone": null,
-  "besoin_resume": "Message de loterie frauduleux annonçant un faux gain de 850 000 EUR et demandant nom et coordonnées bancaires sous 48 heures.",
+  "besoin_resume": "Fausse loterie annonçant un gain de 850 000 EUR, demandant nom complet et coordonnées bancaires sous 48 heures : tentative de fraude.",
   "offre_concernee": null,
   "email": "winner-notice@prize-center-demo.example"
 }

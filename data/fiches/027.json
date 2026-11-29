@@ -5,7 +5,7 @@
   "nom": "Pascal Lemoine",
   "societe": "Lemoine Boutique",
   "telephone": "+352 000 000 51",
-  "besoin_resume": "Client mécontent : troisième erreur ce trimestre sur les bulletins de paie de ses salariés. Demande une correction immédiate et menace de consulter un avocat.",
+  "besoin_resume": "Réclamation : des erreurs répétées (trois fois ce trimestre) sur les bulletins de paie des salariés. Le client demande une correction immédiate et menace de consulter son avocat si la situation n'est pas réglée.",
   "offre_concernee": "paie",
   "email": "pascal.lemoine@lemoine-boutique-demo.example"
 }

@@ -1,11 +1,11 @@
 {
-  "categorie": "devis",
+  "categorie": "question",
   "urgence": "normale",
   "langue": "de",
   "nom": "Jonas Becker",
   "societe": "Becker Bau GmbH",
   "telephone": null,
-  "besoin_resume": "Demande de prix pour la gestion de la paie (environ 12 salariés) d'une entreprise de construction.",
+  "besoin_resume": "Le client, une entreprise de bâtiment de 12 salariés, demande si le cabinet prend en charge la gestion de la paie et combien coûte environ un bulletin de salaire.",
   "offre_concernee": "paie",
   "email": "jonas.becker@becker-bau-demo.example"
 }

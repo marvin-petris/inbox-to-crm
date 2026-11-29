@@ -5,7 +5,7 @@
   "nom": "Claire Dumont",
   "societe": "Boulangerie Dumont",
   "telephone": null,
-  "besoin_resume": "Demande de devis pour la tenue de la comptabilité mensuelle d'une boulangerie, avec détail des tarifs et des prestations incluses.",
+  "besoin_resume": "Une boulangerie demande un devis pour la tenue de sa comptabilité mensuelle, avec le détail des tarifs et des prestations incluses.",
   "offre_concernee": "compta",
   "email": "claire.dumont@dumont-demo.example"
 }

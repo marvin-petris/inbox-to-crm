@@ -5,7 +5,7 @@
   "nom": "Bruno Faure",
   "societe": "Faure Électricité",
   "telephone": "+352 000 000 82",
-  "besoin_resume": "Le client attend depuis deux semaines la restitution de ses documents comptables, a déjà relancé par téléphone sans résultat, et demande où en est le dossier.",
-  "offre_concernee": null,
+  "besoin_resume": "Client en attente depuis deux semaines de la restitution de ses documents comptables, malgré une relance téléphonique ; il demande où en est le dossier.",
+  "offre_concernee": "compta",
   "email": "bruno.faure@faure-demo.example"
 }

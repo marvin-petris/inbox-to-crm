@@ -5,7 +5,7 @@
   "nom": "Thierry Colin",
   "societe": "Colin Menuiserie",
   "telephone": null,
-  "besoin_resume": "Savoir si la déclaration de TVA de sa petite entreprise de menuiserie se fait chaque mois ou chaque trimestre.",
+  "besoin_resume": "Le client, menuisier et petite entreprise, demande si la TVA se déclare chaque mois ou chaque trimestre pour son entreprise.",
   "offre_concernee": "tva",
   "email": "thierry.colin@colin-menuiserie-demo.example"
 }

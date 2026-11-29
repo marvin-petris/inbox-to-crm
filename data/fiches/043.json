@@ -1,11 +1,11 @@
 {
   "categorie": "question",
-  "urgence": "basse",
+  "urgence": "normale",
   "langue": "fr",
   "nom": "Mathilde Schmitt",
   "societe": null,
   "telephone": null,
-  "besoin_resume": "Demande de la liste des documents à fournir pour ouvrir un dossier au cabinet, sans échéance précise.",
+  "besoin_resume": "Cliente souhaitant ouvrir un dossier au cabinet et demandant la liste des documents à préparer. Pas de date précise.",
   "offre_concernee": null,
   "email": "mathilde.schmitt@schmitt-demo.example"
 }

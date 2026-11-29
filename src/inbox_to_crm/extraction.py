@@ -12,20 +12,20 @@ Contexte : tu extrais des informations des mails reçus par la société AdminRA
 - Langues de travail : français (principale), anglais, allemand.
 
 Catégories :
-- "devis" : quand une demande de prix est formulée, même sans question explicite. Exemple : une gérante demande le prix de la comptabilité mensuelle.
-- "question" : toute autre question qui ne demande ni explicitement ni implicitement un prix ou un devis. Exemple : un indépendant écrit pour savoir quand le cabinet est ouvert.
+- "devis" : une demande de chiffrage pour une situation précise, en vue d'une prestation. Une simple demande d'ordre de grandeur n'est pas un devis. Exemple : une gérante d'une PME de huit salariés demande un devis pour sa comptabilité mensuelle.
+- "question" : toute question qui ne demande pas explicitement un devis, y compris une demande d'ordre de grandeur, de fourchette de prix ou de fonctionnement des tarifs. Exemple : un indépendant demande combien coûte environ un bilan annuel.
 - "spam" : un message de masse, non ciblé, ou frauduleux. Exemple : un message promettant un rendement garanti.
 - "reclamation" : un client mécontent d'un service rendu. Exemple : la déclaration de TVA a été déposée en retard.
 - "rgpd" : une demande de consulter, corriger ou supprimer les données que le cabinet détient sur la personne.
 - "candidature" : une personne propose sa candidature. Exemple : un comptable avec huit ans d'expérience.
 - "prospection" : une personne ou une société identifiée écrit au cabinet en particulier pour lui vendre quelque chose.
-- "rendez_vous" : une demande pour fixer un rendez-vous. Exemple : une cliente existante veut un rendez-vous sur une question fiscale.
+- "rendez_vous" : une demande pour fixer un rendez-vous, avec une date, un créneau ou des disponibilités. Demander comment prendre rendez-vous ou quels sont les horaires du cabinet n'est pas un rendez-vous, c'est une question. Exemple : une cliente communique ses disponibilités pour convenir d'un rendez-vous.
 - "hors_sujet" : un vrai message, écrit par une vraie personne, qui ne concerne pas les services du cabinet. Exemple : une demande de réparation de fuite d'eau.
 
 Urgence :
-- "basse" : demande générale sans échéance, prospection, spam, hors sujet.
-- "normale" : cas par défaut.
-- "haute" : un délai légal ou une date limite sous 5 jours ouvrés est cité, ou le client menace de résilier ou de saisir un avocat.
+- "basse" : question d'information générale, sans besoin d'une prestation (horaires, langues parlées, réglementation), prospection, spam, hors sujet, candidature (spontanée, en réponse à une offre, ou demande de stage).
+- "normale" : une question qui montre un besoin d'un service du cabinet (ce qu'il peut prendre en charge, ses prix), ou une demande qui appelle une action du cabinet sans échéance proche : devis, rendez-vous, réclamation sans menace, demande RGPD.
+- "haute" : une date limite dans les 5 jours ouvrés est citée, ou le client menace de résilier ou de saisir un avocat. Le délai légal d'un mois d'une demande RGPD n'est pas une urgence haute.
 
 Offres :
 - "creation" : création de société (SARL) : rédaction des statuts, démarches, dépôt au registre.
