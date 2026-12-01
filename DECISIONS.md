@@ -152,3 +152,29 @@ Je note ici chaque choix technique ou de méthode, avec l'alternative écartée 
 
 - **Constat** : le CSV numérote les mails `1`, `2`… alors que les fichiers s'appellent `001.json`, `002.json`…
 - **Choix** : l'identifiant est formaté sur trois chiffres au chargement, pour relier chaque fiche à sa ligne de vérité.
+
+## 2026-11-29
+
+### Consigne : les frontières écrites des deux côtés
+
+- **Choix** : quand deux catégories se touchent, la règle de chacune mentionne explicitement l'autre. « devis » exclut les demandes d'ordre de grandeur, que « question » inclut ; « rendez_vous » exclut le fait de demander comment prendre rendez-vous.
+- **Raison** : sans cela, la règle de priorité tranche à notre place. Résultat : catégorie de 92 % à 100 %.
+
+### Urgence : le critère du client potentiel
+
+- **Choix** : une question qui montre un besoin d'un service du cabinet (ce qu'il peut prendre en charge, ses prix) est en urgence « normale » ; une question d'information générale (horaires, langues, réglementation) est en « basse ».
+- **Raison** : derrière une question de prix, il y a un prospect.
+
+### Arrêt des réglages de la consigne
+
+- **Choix** : s'arrêter à 47 fiches parfaites sur 50, sans règle sur mesure pour les erreurs restantes.
+- **Alternative écartée** : ajouter une règle pour chaque mail encore faux.
+- **Raison** : une consigne réglée mail par mail sur le jeu de test épouse ces 50 mails, et son score ne dit plus rien sur de nouveaux mails (surapprentissage).
+
+## 2026-12-01
+
+### Réétiquetage du jeu de vérité sans regarder le modèle
+
+- **Choix** : quand une nouvelle règle apparaît (ici, le client potentiel), elle est appliquée à tous les mails concernés du jeu de vérité (les 10 mails « question »), sans regarder les réponses du modèle.
+- **Alternative écartée** : corriger seulement les mails où le modèle n'était pas d'accord avec la vérité.
+- **Raison** : sinon, les cas où la vérité et le modèle se trompent dans le même sens ne sont jamais vus, et l'étalon finit aligné sur le modèle. Résultat : 3 étiquettes modifiées (002, 012, 043), le 018 laissé en « basse », conformément à la règle sur la réglementation.
